@@ -1,0 +1,42 @@
+header {
+    width: calc(100vw - 31px);
+    border-bottom: 1px solid #EEEEEE;
+    padding: 0.5rem;
+}
+
+header .header_div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    width: 1024px;
+    margin: 0 auto;
+}
+
+header .header_div a{
+    height: 24px;
+}
+
+header .search_box{
+    display: flex;
+    width: 237px;
+    padding: 3px 8px 3px 8px;
+    border: 1px solid #D4DAE2;
+    border-radius: 15px;
+}
+
+header .search_box input{
+    border: none;
+    font-size: 13px;
+}
+
+header .search_box input:focus{
+    outline: none;
+    font-size: 13px;
+}
+
+header .title_div{
+    width: 555px;
+    text-align: left;
+    display: flex;
+}
